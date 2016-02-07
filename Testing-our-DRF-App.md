@@ -1,6 +1,6 @@
-# Testing our DRF App
-
 In the previous section: [[Getting started with DRF]] we set up a very basic API using DRF. In this section We'll go over how we can use a TDD approach to build our app.
+
+Code for this tutorial is available [here](https://github.com/TangentSolutions/DRF-tutorial/releases/tag/0.2)
 
 ## Test our App: 
 
@@ -576,5 +576,4 @@ fi
 ```
 
 This will automatically run the tests before we push to github. If they fail, it will not push.
-
 
