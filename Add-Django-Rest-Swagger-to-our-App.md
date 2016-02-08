@@ -207,3 +207,11 @@ Read the docs [here](http://django-rest-swagger.readthedocs.org/en/latest/yaml.h
 ## Final Result
 
 With the example above, we should get a nice enhanced Swagger interface looking something like this:
+
+**Overview**
+
+![Overview of documentation](https://s3.amazonaws.com/dropbox.christo/overview.png)
+
+**GET /users/**
+
+![Users docsn](https://s3.amazonaws.com/dropbox.christo/users.png)
