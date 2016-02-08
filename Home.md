@@ -11,6 +11,8 @@
         1. [[Setup Token Authentication]]
         1. [[Add custom permissions]]
         1. [[Adding ad-hoc endpoints]]
+        1. [[Filtering results]]
+        1. [[Searching results]]
 
 ## Topics
 
