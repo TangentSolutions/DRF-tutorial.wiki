@@ -8,5 +8,10 @@
     1. [[Add a Health Endpoint]]
     1. [[Add Django Rest Swagger to our App]]
     1. [[Recipes]]
-        1. [[Authentication]]
-1. [[Testing with Python]]
+        1. [[Setup Token Authentication]]
+        1. [[Add custom permissions]]
+        1. [[Adding ad-hoc endpoints]]
+
+## Topics
+
+1. [[PUT as POST]]
